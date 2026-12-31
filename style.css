@@ -1,0 +1,36 @@
+body{
+font-family:Arial,sans-serif;
+background:#f5f7fb;
+margin:0;
+padding:20px;
+color:#1d2a44;
+}
+.container{
+max-width:600px;
+margin:auto;
+}
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:18px;
+box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+.button,button{
+display:inline-block;
+background:#1d4ed8;
+color:white;
+padding:12px 20px;
+border-radius:12px;
+border:0;
+text-decoration:none;
+margin-top:15px;
+}
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:10px;
+border:1px solid #ccc;
+box-sizing:border-box;
+}

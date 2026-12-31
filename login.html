@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Die Welt des TestDaF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🔐 Login</h1>
+
+<input id="email" placeholder="E-Mail">
+<input id="password" type="password" placeholder="Passwort">
+
+<button class="button" onclick="login()">Einloggen</button>
+
+<p id="message"></p>
+</div>
+
+<script type="module">
+import { login } from "./firebase.js";
+window.login = login;
+</script>
+</body>
+</html>
